@@ -57,8 +57,9 @@ export const projects: Project[] = [
       "Placeholder — add the problem it solves, your architecture, and a measurable outcome.",
     tags: ["React", "Next.js", "Node.js", "PostgreSQL", "Tailwind"],
     image: "/xp.png",
-    videoUrl:
-      "https://drive.google.com/file/d/1fMd0j4Q1hD4_pp7ecQRrNpVYuZUWgrp6/view?usp=sharing",
+    // Video link hidden for now (video unavailable). Uncomment to restore.
+    // videoUrl:
+    //   "https://drive.google.com/file/d/1fMd0j4Q1hD4_pp7ecQRrNpVYuZUWgrp6/view?usp=sharing",
     demoStatus: "archived",
   },
   {
@@ -85,22 +86,6 @@ export type XRProject = {
 };
 
 export const xrProjects: XRProject[] = [
-  {
-    id: "hr-training-pilot",
-    role: "Developer · SimInsights / HyperSkill",
-    org: "SimInsights",
-    title: "HR Immersive AI Training Pilot",
-    description:
-      "A scenario-based HR training simulation combining XR and AI, built on SimInsights' HyperSkill platform. Designed the training scenarios end-to-end — including an AI-driven character playing a represented staff member — to give trainees unlimited, self-paced practice in a low-stakes immersive environment. Built independently during the SimInsights internship and highlighted by leadership as a standout example of initiative.",
-    tags: ["HyperSkill", "AI Training", "XR"],
-    image: "/hr.png",
-    links: [
-      {
-        label: "LinkedIn shoutout post ↗",
-        href: "https://www.linkedin.com/feed/update/urn:li:activity:7386615378329702400/",
-      },
-    ],
-  },
   {
     id: "uci-dorm-vr",
     role: "Lead Developer · EMXR",
@@ -224,17 +209,6 @@ export const experience: ExperienceItem[] = [
       "Organized and ran 2–4 VR showcases and demos across departments for both technical and non-technical audiences.",
       "Mentored students in VR tools and workflows across hackathon-style development cycles.",
       "Led technical direction and delivery within a 4–5 person team.",
-    ],
-  },
-  {
-    period: "Summer 2025",
-    title: "Backend Developer",
-    org: "SimInsights",
-    bullets: [
-      "Migrated the SimGenie backend from synchronous Flask to asynchronous FastAPI, enabling concurrent request handling under multi-user load.",
-      "Implemented partial WebSocket functionality for real-time interactions, eliminating blocking behavior across simultaneous prompts.",
-      "Independently designed and built a scenario-based HR/AI training simulation on the HyperSkill platform, recognized by leadership as a standout example of initiative and communication alongside technical delivery.",
-      "Worked within a ~10-engineer team in a production environment.",
     ],
   },
 ];
