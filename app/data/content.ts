@@ -48,14 +48,11 @@ export const projects: Project[] = [
     id: "xperience",
     featured: true,
     category: "Full-Stack · Lead Developer",
-    year: "2026",
+    year: "2024",
     title: "Xperience",
-    // TODO(Arceny): still placeholder text — send a real description
-    // (what it does, the problem it solves, your role/stack) and I'll
-    // swap this in. Video link is wired up below already.
     description:
-      "Placeholder — add the problem it solves, your architecture, and a measurable outcome.",
-    tags: ["React", "Next.js", "Node.js", "PostgreSQL", "Tailwind"],
+      "A social platform with profiles, event posting, and dynamic content, built as a group capstone with a Node.js/Express backend, a PostgreSQL database, and a React frontend. Earned faculty recognition for exceeding project requirements.",
+    tags: ["React", "CSS", "Node.js", "Express", "PostgreSQL"],
     image: "/xp.png",
     // Video link hidden for now (video unavailable). Uncomment to restore.
     // videoUrl:
@@ -68,7 +65,7 @@ export const projects: Project[] = [
     year: "2026",
     title: "A Trip Around the Asteroid Belt",
     description:
-      "A Monopoly-style educational game built in Unity for NASA's Psyche mission. Developed core gameplay systems — turn management, state management, and rule logic — and led a structured user-testing initiative spanning black-box testing with non-technical users and white-box testing with technical users. Coordinated project logistics and communication directly with the NASA Psyche Mission sponsor across two academic terms with a 5-person team.",
+      "A Monopoly-style educational game built in Unity for NASA's Psyche mission. Developed core gameplay systems — turn management, state management, and rule logic — and led a structured user-testing initiative spanning black-box testing with non-technical users and white-box testing with technical users. Worked with a 5-person team on this NASA Psyche Mission-sponsored project across two academic terms.",
     tags: ["Unity", "C#", "Game Design"],
   },
 ];
@@ -137,7 +134,7 @@ export const skillGroups: { title: string; items: string[] }[] = [
   },
   {
     title: "Backend",
-    items: ["Python", "Java", "Node.js", "REST APIs", "PostgreSQL", "MongoDB"],
+    items: ["Python", "Node.js", "REST APIs", "PostgreSQL"],
   },
   {
     title: "XR / VR",
@@ -145,7 +142,7 @@ export const skillGroups: { title: string; items: string[] }[] = [
   },
   {
     title: "Tools",
-    items: ["Git", "Docker", "Figma", "Linux"],
+    items: ["Git", "Figma", "Linux"],
   },
 ];
 
@@ -166,17 +163,17 @@ export const experience: ExperienceItem[] = [
       "Built the full frontend of EaselReel using Next.js and Tailwind CSS — a production-ready company website showcasing products, partners, and achievements.",
       "Integrated backend APIs to enable authentication, licensing flows, and navigation into XR platform features.",
       "Implemented dynamic UI behavior, including content segmentation to display institution-specific data within the platform.",
-      "Worked within a ~20-engineer org, collaborating closely with a 5-person team in an agile workflow with tickets, deadlines, and weekly syncs.",
+      "Worked on a 5-engineer team in an agile workflow with tickets, deadlines, and weekly syncs.",
     ],
   },
   {
     period: "January 2026 — June 2026",
-    title: "Lead Developer / Systems Engineer",
+    title: "Developer; Testing Lead",
     org: "NASA Psyche Capstone",
     bullets: [
       "Developed core gameplay systems — turn management, state management, and rule logic — for a Monopoly-style educational game in Unity.",
       "Led a structured user-testing initiative combining black-box testing (non-technical users) and white-box testing (technical users), recruiting testers and incorporating feedback iteratively.",
-      "Owned project coordination, communication, and logistics, working directly with the NASA Psyche Mission sponsor across a 5-person team over two academic terms.",
+      "Worked with a 5-person team on a project sponsored by the NASA Psyche Mission over two academic terms.",
     ],
   },
   {
