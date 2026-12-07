@@ -14,7 +14,7 @@ export function ProjectsSection() {
           index="01"
           kicker="Featured Projects"
           title="Full-stack work, shipped."
-          description="Full-stack apps I built end-to-end — schema and API through interface and deploy. Several ran live on AWS during coursework and are now archived to avoid ongoing hosting costs; source and demos are available on request."
+          description="Full-stack work — from schema and API through interface. Source and demos are available on request."
         />
 
         {featured && (
