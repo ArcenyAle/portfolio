@@ -89,7 +89,7 @@ export const xrProjects: XRProject[] = [
     org: "EMXR / UCI",
     title: "UCI Dorm VR Experience",
     description:
-      "Led development of 4 interactive VR dorm environments in Unity, with full user-navigation systems for exploring each space. Delivered the experience live at UCI Celebrate, supporting 20–30 simultaneous VR headsets under continuous foot traffic. Built two deployment paths — a standalone Unity build for sideloading onto headsets, and a Hyperscale-hosted version for scalable live demos — leading architecture decisions across a 3-developer team.",
+      "Led development of 4 interactive VR dorm environments in Unity, with full user-navigation systems for exploring each space. Delivered the experience live at UCI Celebrate, supporting 20–30 simultaneous VR headsets under continuous foot traffic. Built two deployment paths — a standalone Unity build for sideloading onto headsets, and a HyperSkill-hosted version for scalable live demos — leading architecture decisions across a 3-developer team.",
     tags: ["Unity", "C#", "Meta Quest"],
     image: "/emxr.png",
     links: [
@@ -118,11 +118,11 @@ export const xrProjects: XRProject[] = [
   },
   {
     id: "vr-library",
-    role: "Developer · UCI VR Lab",
-    org: "UCI VR Lab",
+    role: "Developer · UCI Humanities VR Lab",
+    org: "UCI Humanities VR Lab",
     title: "VR Library",
     description:
-      "An interactive VR library — clicking a bookshelf launches an in-headset 360° video tied to that shelf's subject. The build is complete; UCI VR Lab plans to refine and publicly release it. No screenshots yet since it's unpublished.",
+      "An interactive VR library — clicking a bookshelf launches an in-headset 360° video tied to that shelf's subject. The build is complete; UCI Humanities VR Lab plans to refine and publicly release it. No screenshots yet since it's unpublished.",
     tags: ["Unity", "C#", "360 Video"],
   },
 ];
@@ -193,14 +193,14 @@ export const experience: ExperienceItem[] = [
     bullets: [
       "Led development of 4 interactive VR dorm environments in Unity, including full user-navigation systems.",
       "Delivered the experience at UCI Celebrate, supporting 20–30 simultaneous VR headsets under continuous foot traffic.",
-      "Built both a standalone sideloadable Unity build and a Hyperscale-hosted deployment for scalable live demos.",
+      "Built both a standalone sideloadable Unity build and a HyperSkill-hosted deployment for scalable live demos.",
       "Led architecture decisions across a 3-developer team.",
     ],
   },
   {
     period: "2025 — 2026 (Academic Year)",
     title: "VR Developer / Lead Developer",
-    org: "UCI VR Lab",
+    org: "UCI Humanities VR Lab",
     bullets: [
       "Led development of multiple VR experiences in Unity, including 360° immersive environments.",
       "Organized and ran 2–4 VR showcases and demos across departments for both technical and non-technical audiences.",
